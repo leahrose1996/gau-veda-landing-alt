@@ -1,0 +1,1179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gau Veda | Alternate Homepage Concept</title>
+    <meta
+      name="description"
+      content="Alternate Gau Veda homepage concept with a warmer, more festive turmeric-and-vermillion visual direction for DFW sacred cow blessing services."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --turmeric: #f7c948;
+        --marigold: #e8a229;
+        --vermillion: #9f2d22;
+        --deep-red: #7a2019;
+        --leaf: #35653e;
+        --leaf-dark: #21482b;
+        --cream: #fff9eb;
+        --cream-deep: #fdf1cf;
+        --sand: #f2e0b5;
+        --ink: #2f231b;
+        --ink-soft: #5a483b;
+        --line: rgba(122, 72, 25, 0.14);
+        --white: #ffffff;
+        --shadow-lg: 0 28px 64px rgba(74, 45, 18, 0.14);
+        --shadow-md: 0 18px 36px rgba(74, 45, 18, 0.1);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(800px 400px at 0% 0%, rgba(247, 201, 72, 0.22), transparent 52%),
+          radial-gradient(720px 320px at 100% 8%, rgba(53, 101, 62, 0.1), transparent 40%),
+          linear-gradient(180deg, #fff7e8 0%, #fffdf7 45%, #fff6e5 100%);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      p {
+        margin: 0;
+        color: var(--ink-soft);
+        line-height: 1.7;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        font-family: "Cormorant Garamond", serif;
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+      }
+
+      .container {
+        width: min(1180px, calc(100vw - 32px));
+        margin: 0 auto;
+      }
+
+      .top-toran {
+        height: 10px;
+        background: linear-gradient(90deg, var(--vermillion), var(--turmeric), var(--leaf), var(--vermillion));
+      }
+
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(255, 249, 235, 0.93);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(159, 45, 34, 0.08);
+        box-shadow: 0 8px 22px rgba(95, 56, 22, 0.06);
+      }
+
+      .nav-inner {
+        min-height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+      }
+
+      .brand-badge {
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        background:
+          linear-gradient(180deg, rgba(247,201,72,0.35), rgba(232,162,41,0.18)),
+          linear-gradient(135deg, #fff8ea 0%, #fbe5ba 100%);
+        border: 2px solid rgba(159, 45, 34, 0.15);
+        box-shadow: var(--shadow-md);
+      }
+
+      .brand-title {
+        font-size: 2rem;
+        color: var(--deep-red);
+        font-weight: 700;
+      }
+
+      .brand-sub {
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: var(--marigold);
+        font-weight: 800;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        flex-wrap: wrap;
+      }
+
+      .nav-link {
+        font-weight: 700;
+        color: #60462f;
+        padding: 0.7rem 0.85rem;
+        border-radius: 999px;
+      }
+
+      .nav-link:hover {
+        background: rgba(232, 162, 41, 0.1);
+        color: var(--vermillion);
+      }
+
+      .dropdown {
+        position: relative;
+      }
+
+      .dropdown > button {
+        appearance: none;
+        border: none;
+        background: transparent;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        color: #60462f;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+        padding: 0.7rem 0.85rem;
+        border-radius: 999px;
+      }
+
+      .dropdown > button:hover {
+        background: rgba(232, 162, 41, 0.1);
+        color: var(--vermillion);
+      }
+
+      .dropdown-menu {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        width: 270px;
+        padding: 0.5rem;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.98);
+        border: 1px solid rgba(159, 45, 34, 0.12);
+        box-shadow: var(--shadow-lg);
+        display: none;
+      }
+
+      .dropdown:hover .dropdown-menu {
+        display: block;
+      }
+
+      .dropdown-item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.9rem 0.95rem;
+        border-radius: 14px;
+        font-weight: 700;
+        color: #60462f;
+      }
+
+      .dropdown-item:hover {
+        background: rgba(255, 247, 237, 1);
+        color: var(--vermillion);
+      }
+
+      .dropdown-icon {
+        width: 18px;
+        text-align: center;
+      }
+
+      .btn {
+        border: none;
+        cursor: pointer;
+        border-radius: 999px;
+        padding: 0.92rem 1.18rem;
+        font-weight: 800;
+        font-family: inherit;
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+
+      .btn-primary {
+        color: #fff;
+        background: linear-gradient(135deg, var(--vermillion), var(--marigold));
+        box-shadow: 0 16px 30px rgba(159, 45, 34, 0.2);
+      }
+
+      .btn-secondary {
+        background: rgba(255,255,255,0.68);
+        border: 1px solid rgba(122, 72, 25, 0.14);
+        color: var(--leaf-dark);
+      }
+
+      .hero {
+        padding: 44px 0 56px;
+      }
+
+      .hero-shell {
+        position: relative;
+        overflow: hidden;
+        border-radius: 34px;
+        background:
+          radial-gradient(circle at 15% 15%, rgba(247,201,72,0.25), transparent 28%),
+          radial-gradient(circle at 84% 18%, rgba(53,101,62,0.12), transparent 24%),
+          linear-gradient(135deg, #fff5df 0%, #fffdf7 55%, #fdf0cf 100%);
+        border: 1px solid rgba(159, 45, 34, 0.08);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .hero-shell::before {
+        content: "";
+        position: absolute;
+        inset: 22px;
+        border-radius: 26px;
+        border: 1px solid rgba(232, 162, 41, 0.24);
+        pointer-events: none;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.02fr 0.98fr;
+        gap: 1.2rem;
+        padding: 30px;
+        align-items: stretch;
+      }
+
+      .hero-copy {
+        padding: 1rem 0.3rem 1rem 0.2rem;
+      }
+
+      .top-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        padding: 0.55rem 0.85rem;
+        border-radius: 999px;
+        background: rgba(255,255,255,0.75);
+        border: 1px solid rgba(215, 153, 104, 0.24);
+        font-size: 0.84rem;
+        font-weight: 800;
+        color: var(--leaf);
+        box-shadow: var(--shadow-md);
+      }
+
+      .top-pill .stars {
+        color: var(--marigold);
+        letter-spacing: 0.12em;
+      }
+
+      h1 {
+        margin-top: 1.1rem;
+        font-size: clamp(2.8rem, 6vw, 5.4rem);
+        max-width: 11ch;
+        color: var(--deep-red);
+      }
+
+      .hero-sub {
+        margin-top: 1rem;
+        font-size: 1.14rem;
+        max-width: 57ch;
+        color: #5b4534;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.45rem;
+      }
+
+      .value-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin-top: 1.1rem;
+      }
+
+      .value-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        border-radius: 999px;
+        padding: 0.65rem 0.95rem;
+        background: linear-gradient(180deg, #fffdf4, #fff7e7);
+        border: 1px solid rgba(215, 153, 104, 0.28);
+        box-shadow: 0 12px 24px rgba(74, 45, 18, 0.06);
+        color: #6c5139;
+        font-size: 0.88rem;
+        font-weight: 800;
+      }
+
+      .value-pill::before {
+        content: "✓";
+        color: #d79968;
+      }
+
+      .hero-visual {
+        position: relative;
+        min-height: 680px;
+      }
+
+      .photo-main {
+        position: absolute;
+        inset: 0 0 170px 0;
+        border-radius: 28px;
+        background:
+          linear-gradient(180deg, rgba(250, 238, 205, 0.82), rgba(255, 251, 244, 0.95)),
+          repeating-linear-gradient(135deg, rgba(232,162,41,0.06), rgba(232,162,41,0.06) 11px, rgba(53,101,62,0.04) 11px, rgba(53,101,62,0.04) 22px);
+        border: 1px solid rgba(159, 45, 34, 0.1);
+        display: grid;
+        place-items: center;
+        color: #6d5540;
+        text-align: center;
+        padding: 0 2rem;
+      }
+
+      .floating-card {
+        position: absolute;
+        background: rgba(255,255,255,0.9);
+        border-radius: 24px;
+        border: 1px solid rgba(159, 45, 34, 0.1);
+        box-shadow: var(--shadow-md);
+        backdrop-filter: blur(10px);
+      }
+
+      .floating-card.top {
+        top: 28px;
+        right: 22px;
+        width: 220px;
+        padding: 1rem;
+      }
+
+      .floating-card.bottom {
+        left: 18px;
+        right: 18px;
+        bottom: 18px;
+        padding: 1.05rem;
+      }
+
+      .fc-label {
+        font-size: 0.77rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--vermillion);
+        font-weight: 800;
+      }
+
+      .fc-title {
+        margin-top: 0.38rem;
+        font-size: 1.18rem;
+        color: var(--leaf-dark);
+        font-family: "Cormorant Garamond", serif;
+      }
+
+      .fc-text {
+        margin-top: 0.35rem;
+        font-size: 0.92rem;
+        color: var(--ink-soft);
+      }
+
+      .fc-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.7rem;
+        margin-top: 0.85rem;
+      }
+
+      .fc-stat {
+        padding-top: 0.7rem;
+        border-top: 1px solid rgba(122, 72, 25, 0.1);
+      }
+
+      .fc-stat strong {
+        display: block;
+        color: var(--deep-red);
+        font-size: 0.95rem;
+      }
+
+      .fc-stat span {
+        display: block;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      .section {
+        padding: 68px 0;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.2rem;
+      }
+
+      .card {
+        border-radius: 30px;
+        padding: 2rem;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .card.light {
+        background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,247,230,0.92));
+        border: 1px solid rgba(159, 45, 34, 0.08);
+        box-shadow: var(--shadow-md);
+      }
+
+      .card.gold {
+        background:
+          radial-gradient(circle at 88% 18%, rgba(159,45,34,0.12), transparent 22%),
+          linear-gradient(180deg, #fff4d6 0%, #fff9ee 100%);
+        border: 1px solid rgba(232, 162, 41, 0.18);
+        box-shadow: var(--shadow-md);
+      }
+
+      .card.dark {
+        background: linear-gradient(180deg, #21482b 0%, #183623 100%);
+        color: #f8f0e2;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .card.dark p,
+      .card.dark h2,
+      .card.dark h3,
+      .card.dark strong,
+      .card.dark .eyekicker {
+        color: inherit;
+      }
+
+      .eyekicker {
+        display: inline-block;
+        margin-bottom: 0.9rem;
+        color: var(--vermillion);
+        font-size: 0.84rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-weight: 800;
+      }
+
+      .section h2 {
+        font-size: clamp(2rem, 3.3vw, 3.2rem);
+        color: var(--deep-red);
+        max-width: 12ch;
+      }
+
+      .process-head h2 {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .process-head .section-copy {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .reviews .process-head h2 {
+        font-size: clamp(2.4rem, 4.2vw, 4rem);
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        color: var(--deep-red);
+      }
+
+      .reviews .process-head .eyekicker {
+        display: none;
+      }
+
+      .section-copy {
+        margin-top: 1rem;
+        max-width: 58ch;
+      }
+
+      .bullet-stack {
+        display: grid;
+        gap: 0.9rem;
+        margin-top: 1.3rem;
+      }
+
+      .bullet {
+        display: grid;
+        grid-template-columns: 46px 1fr;
+        gap: 0.8rem;
+      }
+
+      .bullet-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(180deg, rgba(247,201,72,0.2), rgba(159,45,34,0.08));
+        border: 1px solid rgba(159,45,34,0.1);
+        color: var(--leaf-dark);
+        font-weight: 800;
+      }
+
+      .bullet strong {
+        display: block;
+        font-size: 1rem;
+        color: var(--ink);
+      }
+
+      .bullet span {
+        display: block;
+        margin-top: 0.2rem;
+        color: var(--ink-soft);
+      }
+
+      .dark-points {
+        display: grid;
+        gap: 0.9rem;
+        margin-top: 1.3rem;
+      }
+
+      .dark-point {
+        display: grid;
+        grid-template-columns: 18px 1fr;
+        gap: 0.75rem;
+      }
+
+      .dark-point .dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        margin-top: 0.4rem;
+        background: linear-gradient(135deg, var(--turmeric), #f7ddb0);
+      }
+
+      .process-head {
+        max-width: 100%;
+        margin-bottom: 1.6rem;
+        text-align: center;
+      }
+
+      .process-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+      }
+
+      .process-card {
+        border-radius: 26px;
+        padding: 1.35rem;
+        background: linear-gradient(180deg, rgba(255,255,255,0.94), rgba(255,244,224,0.95));
+        border: 1px solid rgba(159,45,34,0.08);
+        box-shadow: var(--shadow-md);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .process-card::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 5px;
+        background: linear-gradient(180deg, var(--marigold), var(--vermillion));
+      }
+
+      .process-number {
+        width: 52px;
+        height: 52px;
+        display: grid;
+        place-items: center;
+        border-radius: 18px;
+        background: linear-gradient(180deg, rgba(247,201,72,0.22), rgba(159,45,34,0.08));
+        color: var(--deep-red);
+        font-weight: 800;
+        margin-bottom: 0.9rem;
+      }
+
+      .process-card h3 {
+        font-size: 1.55rem;
+        color: var(--leaf-dark);
+      }
+
+      .reviews {
+        position: relative;
+        padding-top: 86px;
+        padding-bottom: 86px;
+      }
+
+      .reviews::before {
+        content: "";
+        position: absolute;
+        inset: 28px 0 28px 0;
+        border-radius: 36px;
+        background:
+          radial-gradient(420px 180px at 12% 30%, rgba(247,201,72,0.18), transparent 55%),
+          radial-gradient(340px 160px at 88% 40%, rgba(159,45,34,0.14), transparent 48%),
+          linear-gradient(180deg, rgba(255,245,225,0.85), rgba(255,251,242,0.95));
+        border: 1px solid rgba(159,45,34,0.08);
+        box-shadow: var(--shadow-lg);
+        pointer-events: none;
+      }
+
+      .reviews .container {
+        position: relative;
+        z-index: 1;
+      }
+
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+      }
+
+      .review-card {
+        border-radius: 26px;
+        padding: 1.35rem;
+        background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,245,225,0.98));
+        border: 1px solid rgba(159,45,34,0.08);
+        box-shadow: var(--shadow-md);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .review-card::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 5px;
+        background: linear-gradient(180deg, var(--marigold), var(--vermillion));
+      }
+
+      .stars-row {
+        color: #d79968;
+        letter-spacing: 0.13em;
+        font-size: 1rem;
+        margin-bottom: 0.85rem;
+      }
+
+      .review-meta {
+        margin-top: 1rem;
+        padding-top: 0.85rem;
+        border-top: 1px solid rgba(122,72,25,0.08);
+      }
+
+      .review-meta strong {
+        display: block;
+        color: var(--leaf-dark);
+        font-size: 0.95rem;
+      }
+
+      .review-meta span {
+        display: block;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .cta-shell {
+        border-radius: 36px;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 15% 82%, rgba(159,45,34,0.12), transparent 22%),
+          radial-gradient(circle at 85% 16%, rgba(247,201,72,0.22), transparent 26%),
+          linear-gradient(135deg, #fff2da 0%, #fffdf8 55%, #fdf0cf 100%);
+        border: 1px solid rgba(159,45,34,0.08);
+        box-shadow: var(--shadow-lg);
+        padding: 2rem;
+      }
+
+      .cta-grid {
+        display: grid;
+        grid-template-columns: 0.94fr 1.06fr;
+        gap: 1.2rem;
+      }
+
+      .faq {
+        display: grid;
+        gap: 0.8rem;
+        margin-top: 1rem;
+      }
+
+      .faq-item {
+        border-radius: 18px;
+        background: rgba(255,255,255,0.76);
+        border: 1px solid rgba(159,45,34,0.08);
+        overflow: hidden;
+      }
+
+      .faq-q {
+        width: 100%;
+        border: none;
+        background: transparent;
+        text-align: left;
+        font: inherit;
+        font-weight: 800;
+        color: var(--ink);
+        padding: 1rem 1.05rem;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .faq-q::after {
+        content: "+";
+        color: var(--vermillion);
+        font-size: 1.1rem;
+      }
+
+      .faq-item.open .faq-q::after {
+        content: "−";
+      }
+
+      .faq-a {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.2s ease;
+        padding: 0 1.05rem;
+      }
+
+      .faq-item.open .faq-a {
+        max-height: 180px;
+        padding: 0 1.05rem 1rem;
+      }
+
+      .form-card {
+        background: rgba(255,255,255,0.86);
+        border: 1px solid rgba(159,45,34,0.08);
+        border-radius: 28px;
+        padding: 1.45rem;
+        box-shadow: var(--shadow-md);
+      }
+
+      .form-card h3 {
+        font-size: 1.8rem;
+        color: var(--deep-red);
+      }
+
+      form {
+        display: grid;
+        gap: 0.8rem;
+        margin-top: 1rem;
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.8rem;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 0.38rem;
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: #4d3426;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        border-radius: 14px;
+        border: 1px solid rgba(122,72,25,0.16);
+        background: rgba(255,255,255,0.98);
+        padding: 0.9rem;
+        font: inherit;
+      }
+
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: none;
+        border-color: rgba(232, 162, 41, 0.85);
+        box-shadow: 0 0 0 4px rgba(232, 162, 41, 0.14);
+      }
+
+      .micro {
+        margin-top: 0.5rem;
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+
+      footer {
+        padding: 28px 0 44px;
+      }
+
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+
+      @media (max-width: 980px) {
+        .hero-grid,
+        .split,
+        .process-grid,
+        .reviews-grid,
+        .cta-grid,
+        .row {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-visual {
+          min-height: 560px;
+        }
+      }
+
+      @media (max-width: 720px) {
+        .nav-inner {
+          padding: 12px 0;
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .hero-grid {
+          padding: 20px;
+        }
+
+        h1 {
+          font-size: clamp(2.3rem, 12vw, 3.7rem);
+        }
+
+        .photo-main {
+          inset: 0 0 160px 0;
+        }
+
+        .floating-card.top,
+        .floating-card.bottom {
+          left: 16px;
+          right: 16px;
+          width: auto;
+        }
+
+        .floating-card.top {
+          top: auto;
+          bottom: 122px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-toran"></div>
+
+    <nav class="nav">
+      <div class="container nav-inner">
+        <div class="brand">
+          <div class="brand-badge"></div>
+          <div>
+            <div class="brand-title">Gau Veda</div>
+            <div class="brand-sub">Sacred Services</div>
+          </div>
+        </div>
+        <div class="nav-links">
+          <div class="dropdown">
+            <button type="button">Services ▾</button>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="#services"><span class="dropdown-icon">⌂</span> Griha Pravesh</a>
+              <a class="dropdown-item" href="#services"><span class="dropdown-icon">❤</span> Weddings (Baraat)</a>
+              <a class="dropdown-item" href="#services"><span class="dropdown-icon">🎁</span> Baby Showers</a>
+              <a class="dropdown-item" href="#services"><span class="dropdown-icon">📷</span> Photography Add-on</a>
+            </div>
+          </div>
+          <a class="nav-link" href="#process">Process</a>
+          <a class="nav-link" href="#reviews">Reviews</a>
+          <a class="btn btn-primary" href="#quote">Check Availability</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-shell">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="top-pill"><span class="stars">★★★★★</span> Serving Frisco, Plano, Prosper & nearby DFW communities</div>
+              <h1>Bring blessings home with warmth, beauty, and reverence.</h1>
+              <p class="hero-sub">
+                Invite the divine energy of our gentle Brahma Cow. Perfect for Griha Pravesh and Vastu Shanti ceremonies.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#quote">Check Availability</a>
+                <a class="btn btn-secondary" href="#process">How it Works</a>
+              </div>
+              <div class="value-row">
+                <div class="value-pill">Pure Brahma Breed</div>
+                <div class="value-pill">Gentle Cow</div>
+                <div class="value-pill">No-Mess Guarantee</div>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <div class="photo-main">Replace with a vibrant, premium photo featuring a welcoming entryway, floral details, and a calm ceremonial setting.</div>
+              <div class="floating-card top">
+                <div class="fc-label">For sacred beginnings</div>
+                <div class="fc-title">A blessing that feels beautiful and well cared for</div>
+                <div class="fc-text">Warm, intentional, and grounded in family comfort.</div>
+              </div>
+              <div class="floating-card bottom">
+                <div class="fc-label">What families remember</div>
+                <div class="fc-title">The feeling of peace in the home</div>
+                <div class="fc-stats">
+                  <div class="fc-stat">
+                    <strong>Respect</strong>
+                    <span>For the ritual</span>
+                  </div>
+                  <div class="fc-stat">
+                    <strong>Comfort</strong>
+                    <span>For the family</span>
+                  </div>
+                  <div class="fc-stat">
+                    <strong>Care</strong>
+                    <span>For the home</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container split">
+          <article class="card gold">
+            <div class="eyekicker">One Cow. Many Blessings.</div>
+            <h2>For families who want the day to feel proper and peaceful.</h2>
+            <p class="section-copy">
+              Gau Veda is designed for Hindu families who want a sacred cow blessing handled with cultural respect, calm preparation, and a sense of grace from the moment the day begins.
+            </p>
+            <div class="bullet-stack">
+              <div class="bullet">
+                <div class="bullet-icon">ॐ</div>
+                <div>
+                  <strong>Respect for the ritual</strong>
+                  <span>The blessing is treated with warmth, seriousness, and reverence.</span>
+                </div>
+              </div>
+              <div class="bullet">
+                <div class="bullet-icon">❤</div>
+                <div>
+                  <strong>Comfort for the family</strong>
+                  <span>Parents, elders, children, and guests should all feel at ease.</span>
+                </div>
+              </div>
+              <div class="bullet">
+                <div class="bullet-icon">⌂</div>
+                <div>
+                  <strong>Care for the home</strong>
+                  <span>Preparation and household flow are considered before the day arrives.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card dark">
+            <div class="eyekicker">Why families choose this</div>
+            <h2>Peace of mind matters just as much as tradition.</h2>
+            <div class="dark-points">
+              <div class="dark-point"><div class="dot"></div><div><strong>They want the blessing to feel respectful and right</strong></div></div>
+              <div class="dark-point"><div class="dot"></div><div><strong>They want their home and guests cared for thoughtfully</strong></div></div>
+              <div class="dark-point"><div class="dot"></div><div><strong>They want the day to feel smooth, not tense or uncertain</strong></div></div>
+            </div>
+            <p class="section-copy" style="color: rgba(248, 240, 226, 0.88); margin-top: 1.2rem;">
+              What makes the experience feel premium is not excess. It is the quiet confidence that everything is being handled properly.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="process">
+        <div class="container">
+          <div class="process-head">
+            <div class="eyekicker">Stress-Free Blessings</div>
+            <h2>We handle the mess and the logistics. You focus on the blessing.</h2>
+            <p class="section-copy">
+              The process stays simple so your family can stay centered on the blessing itself.
+            </p>
+          </div>
+          <div class="process-grid">
+            <article class="process-card">
+              <div class="process-number">01</div>
+              <h3>Tell us about your day</h3>
+              <p>Share your date, location, and anything important about your home or family. We will let you know what is possible and what to expect.</p>
+            </article>
+            <article class="process-card">
+              <div class="process-number">02</div>
+              <h3>Stress-Free Blessings</h3>
+              <p>We handle the mess and the logistics. You focus on the blessing.</p>
+            </article>
+            <article class="process-card">
+              <div class="process-number">03</div>
+              <h3>A calm and respectful arrival</h3>
+              <p>On the day itself, everything should feel steady, respectful, and well guided from arrival to blessing.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews">
+        <div class="container">
+          <div class="process-head">
+            <div class="eyekicker">Blessed Families</div>
+            <h2>Blessed Families</h2>
+            <p class="section-copy" style="max-width: 52ch; margin-left: auto; margin-right: auto;">A few kind words from families who wanted the day to feel peaceful, respectful, and well handled.</p>
+          </div>
+          <div class="reviews-grid">
+            <article class="review-card">
+              <div class="stars-row">★★★★★</div>
+              <p>“What we loved most was how calm everything felt. My parents felt respected, the children were comfortable, and the whole experience felt very natural.”</p>
+              <div class="review-meta"><strong>Priya & Arjun</strong><span>Frisco, Texas</span></div>
+            </article>
+            <article class="review-card">
+              <div class="stars-row">★★★★★</div>
+              <p>“We were worried about the logistics more than anything. Instead, it felt smooth, thoughtful, and beautifully handled from start to finish.”</p>
+              <div class="review-meta"><strong>Meena Family</strong><span>Plano, Texas</span></div>
+            </article>
+            <article class="review-card">
+              <div class="stars-row">★★★★★</div>
+              <p>“It was important to us that the blessing feel proper but not stressful. That balance is exactly what made the experience so special.”</p>
+              <div class="review-meta"><strong>Sanjay & Kavya</strong><span>Prosper, Texas</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="quote">
+        <div class="container cta-shell">
+          <div class="cta-grid">
+            <div>
+              <div class="eyekicker">Questions and next steps</div>
+              <h2>Simple answers for an important decision.</h2>
+              <p class="section-copy">Before booking, most families want to know whether the blessing will fit their home, their timing, and the way they want the day to feel.</p>
+              <div class="faq">
+                <div class="faq-item">
+                  <button class="faq-q" aria-expanded="false">Is this a priest or temple service?</button>
+                  <div class="faq-a"><p>Gau Veda is a dedicated service for families who want a sacred cow blessing handled with care, planning, and respect.</p></div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-q" aria-expanded="false">What if our home has space or access limitations?</button>
+                  <div class="faq-a"><p>We talk through access, timing, and home setup before confirming the service so there are fewer surprises later.</p></div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-q" aria-expanded="false">How much do you explain before booking?</button>
+                  <div class="faq-a"><p>Enough for your family to feel comfortable, informed, and ready for the next step.</p></div>
+                </div>
+              </div>
+            </div>
+            <div class="form-card">
+              <div class="eyekicker">Request your date</div>
+              <h3>Tell us about your ceremony</h3>
+              <p class="section-copy" style="margin-top:0.6rem;">We only ask for what helps us guide you well.</p>
+              <form id="leadFormAlt">
+                <div class="row">
+                  <div>
+                    <label for="name">Full name</label>
+                    <input id="name" type="text" placeholder="Priya Rao" required />
+                  </div>
+                  <div>
+                    <label for="phone">Phone</label>
+                    <input id="phone" type="tel" placeholder="(555) 555-0000" required />
+                  </div>
+                </div>
+                <div class="row">
+                  <div>
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="you@example.com" required />
+                  </div>
+                  <div>
+                    <label for="suburb">Suburb or ZIP</label>
+                    <input id="suburb" type="text" placeholder="Frisco, TX" required />
+                  </div>
+                </div>
+                <div class="row">
+                  <div>
+                    <label for="date">Preferred date</label>
+                    <input id="date" type="date" required />
+                  </div>
+                  <div>
+                    <label for="guests">Household / guest size</label>
+                    <select id="guests">
+                      <option>1–10</option>
+                      <option>11–20</option>
+                      <option>21–40</option>
+                      <option>40+</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+                  <label for="message">Anything we should know?</label>
+                  <textarea id="message" placeholder="Stairs, pets, timing constraints, apartment access, or anything important to your family"></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit">Check Availability</button>
+                <p class="micro">By submitting, you agree to booking and cancellation terms once the service is confirmed.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer">
+        <div>Gau Veda — Alternate warm ceremonial homepage concept</div>
+        <div>hello@gauveda.com · (972) 549-0000</div>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll('.faq-q').forEach((button) => {
+        button.addEventListener('click', () => {
+          const item = button.closest('.faq-item');
+          const isOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item').forEach((el) => el.classList.remove('open'));
+          document.querySelectorAll('.faq-q').forEach((el) => el.setAttribute('aria-expanded', 'false'));
+          if (!isOpen) {
+            item.classList.add('open');
+            button.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      document.getElementById('leadFormAlt').addEventListener('submit', function (event) {
+        event.preventDefault();
+        alert('Alt-page inquiry captured. Connect this form before launch.');
+      });
+    </script>
+  </body>
+</html>
